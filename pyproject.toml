@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 dynamic = ["version"]
 
-dependencies = ["brainrender>=2.2.0", "matplotlib", "numpy", "myterial", "rich", "shapely"]
+dependencies = ["brainrender>=2.2.0", "brainglobe-atlasapi>=3.0.3", "matplotlib", "numpy", "myterial", "rich", "shapely"]
 
 license = { text = "MIT" }
 
