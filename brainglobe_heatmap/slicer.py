@@ -45,8 +45,7 @@ class Slicer:
         """
         if position is None:
             _position = root.center_of_mass()
-
-        if isinstance(position, (float, int, np.number)):
+        elif isinstance(position, (float, int, np.number)):
             if isinstance(orientation, str):
                 _position = root.center_of_mass()
                 _position[get_ax_idx(orientation)] = position
